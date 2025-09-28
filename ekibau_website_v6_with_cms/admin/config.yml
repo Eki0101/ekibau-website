@@ -1,0 +1,44 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+publish_mode: simple
+locale: hr
+
+collections:
+  - name: "content"
+    label: "Sadržaj stranica"
+    files:
+      - file: "index.html"
+        label: "Početna (index.html)"
+        name: "home"
+        fields:
+          - {label: "Sadržaj (HTML)", name: "body", widget: "code", default: "", output_code_only: true, language: "html"}
+      - file: "services.html"
+        label: "Usluge / Faze (services.html)"
+        name: "services"
+        fields:
+          - {label: "Sadržaj (HTML)", name: "body", widget: "code", default: "", output_code_only: true, language: "html"}
+      - file: "projects.html"
+        label: "Projekti (projects.html)"
+        name: "projects"
+        fields:
+          - {label: "Sadržaj (HTML)", name: "body", widget: "code", default: "", output_code_only: true, language: "html"}
+      - file: "about.html"
+        label: "O nama (about.html)"
+        name: "about"
+        fields:
+          - {label: "Sadržaj (HTML)", name: "body", widget: "code", default: "", output_code_only: true, language: "html"}
+      - file: "contact.html"
+        label: "Kontakt (contact.html)"
+        name: "contact"
+        fields:
+          - {label: "Sadržaj (HTML)", name: "body", widget: "code", default: "", output_code_only: true, language: "html"}
+      - file: "styles.css"
+        label: "Stilovi (styles.css)"
+        name: "styles"
+        fields:
+          - {label: "CSS", name: "body", widget: "code", default: "", output_code_only: true, language: "css"}
